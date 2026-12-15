@@ -334,3 +334,8 @@ class _DynamicLowerBarState extends State<DynamicLowerBar> {
 | **Secondary / Detail Pages** | `''` *(leaves all 5 tabs unselected)* |
 
 *(Tip: Always match route names in `context.goNamed(...)` and `context.pushNamed(...)` to the exact **Route Name** string shown in each page's properties panel in FlutterFlow—case sensitivity matters.)*
+
+
+---
+🚀 **Built by Sandeep Singh · [EchoMate Labs](https://echomatelabs.github.io/)**  
+🎙️ [Try Project EchoMate Live Demo](https://sandeepsingh-tech.github.io/echomate.html#live-demo) · 🛒 [E-Commerce Architecture](https://echomatelabs.github.io/ecommerce/) · 📱 [Hivemart Android App](https://play.google.com/store/apps/details?id=com.hivemart.app)
